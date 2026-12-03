@@ -26,6 +26,10 @@
 
   .screen { flex:1; display:none; flex-direction:column; overflow:hidden; }
   .screen.active { display:flex; }
+  /* 손님 화면 글자는 길게 눌러도 선택(드래그)되지 않게 */
+  #listScreen, #listScreen *, #roomScreen, #roomScreen *, #pickBranch, #pickBranch *, #photoViewer, #photoViewer * {
+    user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; }
+  #listScreen input, #listScreen textarea, #roomScreen input, #roomScreen textarea { user-select:text; -webkit-user-select:text; }
   #listScreen { display:flex; }
   .scroll { flex:1; overflow-y:auto; min-height:0; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
     padding-bottom:calc(var(--safe-b));padding-bottom:calc(env(safe-area-inset-bottom, 0px) + var(--safe-b)); }
@@ -993,7 +997,7 @@
    ============================================================ */
 
 /*__CS_DATA_START__ 아래 두 줄이 이 파일에 들어있는 대화 내용입니다. */
-const DATA_VERSION = "2026-11-19-185050";
+const DATA_VERSION = "2026-12-03-194254";
 const EMBEDDED_DATA = {
  "appName": "메시지",
  "skin": "ios",
@@ -1080,6 +1084,19 @@ const EMBEDDED_DATA = {
      "name": "산장",
      "lists": [
       "홍대_3호점_산장"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x7o3k1ik",
+   "name": "분당점",
+   "children": [
+    {
+     "id": "xmcpgw86",
+     "name": "도깨비마을",
+     "lists": [
+      "분당점_도깨비마을"
      ]
     }
    ]
@@ -5542,6 +5559,656 @@ const EMBEDDED_DATA = {
    },
    "unified": true,
    "today": "2019-07-11"
+  },
+  {
+   "key": "분당점_도깨비마을",
+   "label": "도깨비마을",
+   "title": "메시지",
+   "bottomPad": 0,
+   "threads": [
+    {
+     "id": "xksu1svd",
+     "isGroup": false,
+     "only": [],
+     "per": {
+      "pk024k8": {
+       "unread": 0
+      }
+     },
+     "participants": [
+      {
+       "id": "xuadnxse",
+       "name": "메미리",
+       "sub": ""
+      },
+      {
+       "id": "xnl4k3hy",
+       "name": "아리아빠",
+       "sub": ""
+      }
+     ],
+     "messages": [
+      {
+       "id": "xommzps1",
+       "senderName": "아리아빠",
+       "text": "아리는 잘 지내?",
+       "image": "",
+       "time": "",
+       "date": "2013-05-07",
+       "status": ""
+      },
+      {
+       "id": "x4qktvzi",
+       "senderName": "메미리",
+       "text": "내가 연락하지 말라고 했지?",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xa00hm1l",
+       "senderName": "아리아빠",
+       "text": "얼마 전에 어린이 날이었는데 아리 생각나더라. 많이 컸겠다. 11살인가?",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xl0aigh3",
+       "senderName": "메미리",
+       "text": "힘들어서 도망간 주제에 연락하지 마. 아리 절대 못 만나.",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xugxfi0h",
+       "senderName": "아리아빠",
+       "text": "말을 해도 정말… 그래도 내 자식인데 아빠 노릇 좀 하게 해 줘. 내가 많은 걸 원하는 게 아니잖아. 그냥 소식만 들려줘. 그거면 돼.",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xh5jeq0p",
+       "senderName": "메미리",
+       "text": "양육비도 안 보내주면서 소식만..? 염치를 메밀묵에 갈아버렸니? 됐고 연락하지 마 절대.",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      }
+     ]
+    },
+    {
+     "id": "x4gouukq",
+     "isGroup": false,
+     "only": [],
+     "per": {
+      "pk024k8": {
+       "unread": 0
+      }
+     },
+     "participants": [
+      {
+       "id": "xl42hgd2",
+       "name": "메미리",
+       "sub": ""
+      },
+      {
+       "id": "xmcg8axa",
+       "name": "사랑하는 딸♥",
+       "sub": ""
+      }
+     ],
+     "messages": [
+      {
+       "id": "x9ndcy0s",
+       "senderName": "메미리",
+       "text": "딸 조심히 다녀와~! 오늘도 화이팅 사랑해!",
+       "image": "",
+       "time": "오전 7:50",
+       "date": "2020-07-31",
+       "status": ""
+      },
+      {
+       "id": "xuh3v0v1",
+       "senderName": "사랑하는 딸♥",
+       "text": "넹! 엄마도 오늘 화이팅!!",
+       "image": "",
+       "time": "오전 7:54",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "x7fhnmq9",
+       "senderName": "메미리",
+       "text": "딸 마쳤어?? 언제 와? 오고있어??",
+       "image": "",
+       "time": "오후 11:04",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xcuy2nev",
+       "senderName": "메미리",
+       "text": "전화 좀 받아 걱정되잖아. 보는대로 전화해 당장!",
+       "image": "",
+       "time": "오후 11:30",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xt25f3ea",
+       "senderName": "메미리",
+       "text": "아리야 무슨 일 있니? 제발 연락 좀 해줘. 딸! 전화 제발 받아봐. 아무 일 없는거지? 제발 연락 좀 줘.",
+       "image": "",
+       "time": "오전 1:58",
+       "date": "2020-08-01",
+       "status": ""
+      }
+     ]
+    },
+    {
+     "id": "xudm5dhw",
+     "isGroup": false,
+     "only": [],
+     "per": {
+      "pk024k8": {
+       "unread": 0
+      }
+     },
+     "participants": [
+      {
+       "id": "xnzlfh1e",
+       "name": "메미리",
+       "sub": ""
+      },
+      {
+       "id": "xwzlo61x",
+       "name": "김씨",
+       "sub": ""
+      }
+     ],
+     "messages": [
+      {
+       "id": "xtfablw1",
+       "senderName": "김씨",
+       "text": "아리 엄마, 요새 이장님이 메밀묵 집에서 자주 보이던데??",
+       "image": "",
+       "time": "오후 8:00",
+       "date": "2020-08-07",
+       "status": ""
+      },
+      {
+       "id": "xexgxgr2",
+       "senderName": "메미리",
+       "text": "그래요??",
+       "image": "",
+       "time": "오후 8:01",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xzssr6io",
+       "senderName": "김씨",
+       "text": "저번에 싸운걸로 사과하려고 하는거 아니야??",
+       "image": "",
+       "time": "오후 8:03",
+       "date": "",
+       "status": ""
+      }
+     ]
+    },
+    {
+     "id": "xeo03ery",
+     "isGroup": false,
+     "only": [],
+     "per": {
+      "pk024k8": {
+       "unread": 0
+      }
+     },
+     "participants": [
+      {
+       "id": "x3jrxdcb",
+       "name": "메미리",
+       "sub": ""
+      },
+      {
+       "id": "x0di8np9",
+       "name": "콩쥐팥쥐론",
+       "sub": ""
+      }
+     ],
+     "messages": [
+      {
+       "id": "x15i19bw",
+       "senderName": "콩쥐팥쥐론",
+       "text": "안녕하십니까 고객님. 현재 대출금 51,000,000 원으로 2021년 1월 1일까지 납부를 하셔야 된다는 공지 전달하고자 연락드렸습니다^^",
+       "image": "",
+       "time": "오후 12:00",
+       "date": "2020-07-30",
+       "status": ""
+      },
+      {
+       "id": "x6sx0i8y",
+       "senderName": "메미리",
+       "text": "네 열심히 준비하고 있습니다. 혹시 연장은 힘들까요?",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "x2o68f4a",
+       "senderName": "콩쥐팥쥐론",
+       "text": "고객님 죄송하지만 대출 납부 기간 연장은 절대 불.가. 하시고요. 정확한 기일에 납부 부탁드립니다. 혹시나 정말 혹.시.나. 납부를 하지 않았을 경우에 저희 현장팀이 직접 메미리 고객님의 자택으로 찾아가 성실하고 친절히 독촉을 하게 될 거라는 부분 확인하여 주시길 바랍니다.",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      }
+     ]
+    },
+    {
+     "id": "xiehps5u",
+     "isGroup": false,
+     "only": [],
+     "per": {
+      "p1lqwr76": {
+       "unread": 0
+      }
+     },
+     "participants": [
+      {
+       "id": "xe9iitft",
+       "name": "박경사",
+       "sub": ""
+      },
+      {
+       "id": "x83436zw",
+       "name": "김삼식",
+       "sub": ""
+      }
+     ],
+     "messages": [
+      {
+       "id": "xruxu3dy",
+       "senderName": "박경사",
+       "text": "어르신 안녕하세요 박경사입니다. 오늘 저희 경찰서에서 주민 대상으로 설문지 조사하고 있는데 1시간 뒤에 잠시 뵐 수 있을까요??",
+       "image": "",
+       "time": "오후 8:00",
+       "date": "2020-04-25",
+       "status": ""
+      },
+      {
+       "id": "xpc08kyn",
+       "senderName": "김삼식",
+       "text": "그려. 어디로갈까",
+       "image": "",
+       "time": "오후 8:02",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xgiyvkys",
+       "senderName": "박경사",
+       "text": "산 속 입구에서 뵙겠습니다.",
+       "image": "",
+       "time": "오후 8:02",
+       "date": "",
+       "status": ""
+      }
+     ]
+    },
+    {
+     "id": "xavzfk0l",
+     "isGroup": false,
+     "only": [],
+     "per": {
+      "p1lqwr76": {
+       "unread": 0
+      }
+     },
+     "participants": [
+      {
+       "id": "xl2484em",
+       "name": "박경사",
+       "sub": ""
+      },
+      {
+       "id": "xu28ad0p",
+       "name": "조덕순",
+       "sub": ""
+      }
+     ],
+     "messages": [
+      {
+       "id": "xxha9h5r",
+       "senderName": "박경사",
+       "text": "어르신 안녕하세요 박경사입니다. 오늘 저희 경찰서에서 주민 대상으로 설문지 조사하고 있는데 1시간 뒤에 잠시 뵐 수 있을까요??",
+       "image": "",
+       "time": "오후 8:00",
+       "date": "2020-05-08",
+       "status": ""
+      },
+      {
+       "id": "xk68m138",
+       "senderName": "조덕순",
+       "text": "어디로갈가요?",
+       "image": "",
+       "time": "오후 8:06",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xff5a833",
+       "senderName": "박경사",
+       "text": "산 속 입구에서 뵙겠습니다.",
+       "image": "",
+       "time": "오후 8:07",
+       "date": "",
+       "status": ""
+      }
+     ]
+    },
+    {
+     "id": "xl8pg8y2",
+     "isGroup": false,
+     "only": [],
+     "per": {
+      "py771b4": {
+       "unread": 0
+      },
+      "pxw2tjg": {
+       "unread": 0
+      }
+     },
+     "participants": [
+      {
+       "id": "xfpk6x3l",
+       "name": "오광",
+       "sub": ""
+      },
+      {
+       "id": "xx7gbz20",
+       "name": "이장희",
+       "sub": ""
+      }
+     ],
+     "messages": [
+      {
+       "id": "xwvm2aef",
+       "senderName": "이장희",
+       "text": "안녕하세요. 의뢰 좀 하려고 하는데요",
+       "image": "",
+       "time": "오전 11:30",
+       "date": "2020-07-23",
+       "status": ""
+      },
+      {
+       "id": "xn2z5xlm",
+       "senderName": "오광",
+       "text": "안녕하세요! 무속 관련 모든 의뢰 가능하시구요! 가격은 원하시는 대로 맞춰드리는데 비용이 높아질수록 신통력이 좋아져서 더 정확하고 확실한 결과를 받을 실 수 있습니다!",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xlatw464",
+       "senderName": "이장희",
+       "text": "📎 도깨비 마을 주민 정보.xlsx\n유효기간: ~2020.08.09\n용량: 450.15KB",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xgof40mh",
+       "senderName": "이장희",
+       "text": "여기 있는 사람들 오행 사주 부탁드릴게요. 다른 건 필요없고, 오행 사주 중에 가장 많은 기운만 정리해서 부탁드릴게요. 인당 10만원이면 괜찮을까요?",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "x8pz813e",
+       "senderName": "오광",
+       "text": "네네! 충분합니다! 다른 해석은 필요 없는 거죠?",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xzddam5s",
+       "senderName": "이장희",
+       "text": "네. 오늘 안에 해주시면 따블로 드릴께요.",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xmk10iyb",
+       "senderName": "오광",
+       "text": "네! 금방해서 보내드리겠습니다!",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xxnfvwvf",
+       "senderName": "오광",
+       "text": "📎 도깨비 마을 주민 정보_오행 사주.xlsx\n유효기간: ~2020.08.09\n용량: 480.1KB",
+       "image": "",
+       "time": "오후 6:01",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "x77y9sxf",
+       "senderName": "오광",
+       "text": "고객님 요청하신 자료 보내드립니다~",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xd0wwh8l",
+       "senderName": "이장희",
+       "text": "감사합니다. 혹시 영혼을 가두거나 머물게 하는 부적 같은 것도 있을까요?",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xxfmi0ct",
+       "senderName": "오광",
+       "text": "그럼요! 있습니다.",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "x4d4in6a",
+       "senderName": "이장희",
+       "text": "효과 좋고 오래가는 부적으로 40장 정도 부탁드려도 될까요?",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "x2jd47ys",
+       "senderName": "오광",
+       "text": "그러면 비용이 상당히 나올 텐데 괜찮으신가요?",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "x5f0u8d9",
+       "senderName": "이장희",
+       "text": "바로 입금해드리겠습니다.",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xj540qpz",
+       "senderName": "오광",
+       "text": "감사합니다 고객님. 부적 40장 잘 만들어서 자택으로 안전하게 보내드리겠습니다 고객님~ 감사합니다!",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "x7scvjm3",
+       "senderName": "이장희",
+       "text": "안녕하세요. 혹시 오늘 밤에 굿을 좀 할까하는데 가능한가요?",
+       "image": "",
+       "time": "오후 5:00",
+       "date": "2020-08-07",
+       "status": ""
+      },
+      {
+       "id": "xttr4r4a",
+       "senderName": "오광",
+       "text": "오늘요??? 어디신데요??",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xhira9tr",
+       "senderName": "이장희",
+       "text": "여기 강원도 도깨비 마을입니다. 23시 30분까지 와주시면 원금의 4배 드릴게요. 꼭 필요해서요.",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "x0loszkk",
+       "senderName": "오광",
+       "text": "주소 찍어주시면 맞춰서 바로 가겠습니다! 걱정마세요!!",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "x80hxgbv",
+       "senderName": "이장희",
+       "text": "강원도 퍼팩군 도깨비읍 도깨비 마을로 오시면 됩니다. 마중나가 있겠습니다.",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      },
+      {
+       "id": "xq08ncoc",
+       "senderName": "오광",
+       "text": "넵!! 이따 뵙겠습니다!",
+       "image": "",
+       "time": "",
+       "date": "",
+       "status": ""
+      }
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "pk024k8",
+     "name": "메미리",
+     "sub": "",
+     "avatar": "",
+     "silo": 0
+    },
+    {
+     "id": "p1lqwr76",
+     "name": "박경사",
+     "sub": "",
+     "avatar": "",
+     "silo": 1
+    },
+    {
+     "id": "py771b4",
+     "name": "오광",
+     "sub": "",
+     "avatar": "",
+     "silo": 0
+    },
+    {
+     "id": "pxw2tjg",
+     "name": "이장희",
+     "sub": "",
+     "avatar": "",
+     "silo": 1
+    },
+    {
+     "id": "pebafbk",
+     "name": "아리아빠",
+     "sub": "",
+     "avatar": "",
+     "silo": 0
+    },
+    {
+     "id": "p7gsr6m",
+     "name": "사랑하는 딸♥",
+     "sub": "",
+     "avatar": "",
+     "silo": 1
+    },
+    {
+     "id": "phuyao0",
+     "name": "김씨",
+     "sub": "",
+     "avatar": "",
+     "silo": 0
+    },
+    {
+     "id": "p12ibg08",
+     "name": "콩쥐팥쥐론",
+     "sub": "",
+     "avatar": "",
+     "silo": 1
+    },
+    {
+     "id": "p1b2ts0",
+     "name": "김삼식",
+     "sub": "",
+     "avatar": "",
+     "silo": 0
+    },
+    {
+     "id": "puivyrw",
+     "name": "조덕순",
+     "sub": "",
+     "avatar": "",
+     "silo": 1
+    }
+   ],
+   "alias": {},
+   "unified": true,
+   "today": "2020-08-07"
   }
  ]
 };
